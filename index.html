@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Linker - Professional Tool</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="background-circles">
+    <div class="circle circle-1"></div>
+    <div class="circle circle-2"></div>
+</div>
+
+<div class="container">
+    <div class="glass-card">
+        <header>
+            <i class="fas fa-cloud-upload-alt logo-icon"></i>
+            <h1>Image Linker</h1>
+            <p class="subtitle">បំប្លែងរូបភាពទៅជា Link ក្នុងរយៈពេលប៉ុន្មានវិនាទី</p>
+        </header>
+
+        <div class="upload-section" id="dropZone">
+            <input type="file" id="fileInput" hidden accept="image/*">
+            <div class="upload-content">
+                <i class="fas fa-images"></i>
+                <p>បោះរូបភាពចូលទីនេះ ឬ ចុចដើម្បីជ្រើសរើស</p>
+                <span>គាំទ្រ: JPG, PNG, WEBP</span>
+            </div>
+        </div>
+
+        <div id="loading" class="loader-container">
+            <div class="spinner"></div>
+            <p>កំពុង Upload...</p>
+        </div>
+
+        <div id="resultArea" class="result-area">
+            <div class="preview-wrapper">
+                <img id="preview" src="" alt="Preview">
+            </div>
+            <div class="link-container">
+                <p class="link-label">តំណភ្ជាប់រូបភាពរបស់អ្នក:</p>
+                <div class="link-box">
+                    <span id="linkText"></span>
+                    <button id="copyBtn" title="ចម្លង Link"><i class="far fa-copy"></i></button>
+                </div>
+            </div>
+            <p id="copySuccess" class="copy-success"><i class="fas fa-check-circle"></i> បានចម្លងរួចរាល់!</p>
+        </div>
+
+        <footer>
+            <div class="api-status">
+                <span class="dot"></span> Cloudinary Connected
+            </div>
+        </footer>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
