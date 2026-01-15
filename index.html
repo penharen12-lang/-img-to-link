@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Image Linker - Professional Tool</title>
-    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -25,10 +25,15 @@
 
         <div class="upload-section" id="dropZone">
             <input type="file" id="fileInput" hidden accept="image/*">
-            <div class="upload-content">
+            
+            <div id="uploadPlaceholder" class="upload-content">
                 <i class="fas fa-images"></i>
-                <p>បោះរូបភាពចូលទីនេះ ឬ ចុចដើម្បីជ្រើសរើស</p>
-                <span>គាំទ្រ: JPG, PNG, WEBP</span>
+                <p>បោះរូបភាពចូលទីនេះ</p>
+                <span>JPG, PNG, WEBP</span>
+            </div>
+
+            <div id="previewContainer">
+                <img id="preview" src="" alt="Preview">
             </div>
         </div>
 
@@ -38,22 +43,16 @@
         </div>
 
         <div id="resultArea" class="result-area">
-            <div class="preview-wrapper">
-                <img id="preview" src="" alt="Preview">
-            </div>
-            <div class="link-container">
-                <p class="link-label">តំណភ្ជាប់រូបភាពរបស់អ្នក:</p>
-                <div class="link-box">
-                    <span id="linkText"></span>
-                    <button id="copyBtn" title="ចម្លង Link"><i class="far fa-copy"></i></button>
-                </div>
+            <div class="link-copy-group">
+                <input type="text" id="linkText" readonly>
+                <button id="copyBtn">copy</button>
             </div>
             <p id="copySuccess" class="copy-success"><i class="fas fa-check-circle"></i> បានចម្លងរួចរាល់!</p>
         </div>
 
         <footer>
             <div class="api-status">
-                <span class="dot"></span> Cloudinary Connected
+                <span class="dot"></span> Cloudinary API Connected
             </div>
         </footer>
     </div>
